@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Large model files
+models/best_model_backup.joblib
+models/random_forest_tuned.joblib
+
+# Training data and intermediate files
+models/X_train.csv
+models/X_test.csv
+models/y_train.csv
+models/y_test.csv
+
+# Keep the active model and required preprocessing files
+
+models/random_forest.joblib
